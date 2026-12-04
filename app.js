@@ -293,7 +293,7 @@ function updateChecks(){const set=new Set(S.draft?S.draft.base:[]);document.quer
 
 /* ---------- header, nav, main ---------- */
 function titleFor(){return{discover:'Discover',pal:'Palettes',match:'Match',settings:'Settings'}[S.view]||''}
-function renderHeader(){const h=$('hdr');const sub=S.view==='build'||S.view==='gen';const logo=sub?'':`<div class="hlogo hc">${LOGO}<small>prototype 15</small></div>`;
+function renderHeader(){const h=$('hdr');const sub=S.view==='build'||S.view==='gen';const logo=sub?'':`<div class="hlogo hc">${LOGO}<small>prototype 15.1</small></div>`;
 const share=`<button class="hsharepill" data-a="shareapp" aria-label="Share the ColorShare app">${ICON.shareApp}<span>Share app</span></button>`;
 if(sub){h.innerHTML=`<button class="btn sm ghost icon" data-a="back" aria-label="Back" style="margin-left:-8px">${ICON.back}</button><span class="htitle">${S.view==='gen'?'From one color':'Build palettes'}</span>${share}`;return}
 h.innerHTML=`<span class="htitle">${esc(titleFor())}</span>`+logo+share}
